@@ -1,0 +1,26 @@
+{
+  "name": "vexmod",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bot, API y servicios 24/7 de VEXEN Control",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=@vexmod/api",
+    "dev:bot": "npm run dev --workspace=@vexmod/bot",
+    "build:api": "npm run build --workspace=@vexmod/database && npm run build --workspace=@vexmod/api",
+    "start:api": "npm run start --workspace=@vexmod/api",
+    "start:bot": "npm run start --workspace=@vexmod/bot",
+    "check": "npm run check --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.9",
+    "typescript": "^7.0.2"
+  }
+}
