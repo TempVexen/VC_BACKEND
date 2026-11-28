@@ -10,6 +10,7 @@
   "scripts": {
     "dev:api": "npm run dev --workspace=@vexmod/api",
     "dev:bot": "npm run dev --workspace=@vexmod/bot",
+    "build": "npm run build --workspace=@vexmod/database && npm run build --workspace=@vexmod/api && npm run build --workspace=@vexmod/bot",
     "build:api": "npm run build --workspace=@vexmod/database && npm run build --workspace=@vexmod/api",
     "start:api": "npm run start --workspace=@vexmod/api",
     "start:bot": "npm run start --workspace=@vexmod/bot",
